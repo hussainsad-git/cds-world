@@ -34,3 +34,6 @@ Thumbs.db
 /tools
 /start-server.bat
 cds-update.bundle
+
+# Accidental shell redirects from tinker one-liners (the filename can contain a password)
+/bcrypt*
